@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emberwall has moved</title>
+  <link rel="canonical" href="https://relativelygoodregulation.org/about.html">
+  <meta http-equiv="refresh" content="0; url=https://relativelygoodregulation.org/about.html">
+</head>
+<body>
+  <h1>Emberwall has moved</h1>
+  <p>Continue to <a id="destination" href="https://relativelygoodregulation.org/about.html">https://relativelygoodregulation.org/about.html</a>.</p>
+  <script>
+    const destination = "https://relativelygoodregulation.org" + location.pathname + location.search + location.hash;
+    const link = document.getElementById("destination");
+    link.href = destination;
+    link.textContent = destination;
+    location.replace(destination);
+  </script>
+</body>
+</html>
